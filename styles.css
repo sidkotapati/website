@@ -99,7 +99,11 @@ nav a[aria-current="page"],
 }
 
 .intro.compact {
-  margin-bottom: 44px;
+  margin-bottom: 24px;
+}
+
+.intro.compact h1 {
+  margin-bottom: 12px;
 }
 
 .kicker {
